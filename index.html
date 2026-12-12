@@ -1,81 +1,80 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Untold Egypt Pipeline - Privacy Policy</title>
+<title>OS Reader - read documents aloud in Arabic</title>
+<meta name="description" content="OS Reader is an Android app that reads PDF, Word, EPUB and scanned documents aloud in Arabic, built for screen reader users.">
 <style>
   :root { color-scheme: light dark; }
-  body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #fbfaf7; color: #1d1c1a; }
-  main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
-  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .4rem; }
-  h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
-  p, li { margin: .5rem 0; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", Roboto, "Noto Naskh Arabic", Arial, sans-serif; line-height:1.65; color:#1a1a1a; background:#fafafa; }
+  main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 2.2rem; margin: 0 0 .35rem; letter-spacing:-.02em; }
+  .tagline { font-size: 1.15rem; color:#444; margin: 0 0 2rem; }
+  .download { display:inline-block; background:#1f5f3f; color:#fff; text-decoration:none; padding: .9rem 1.6rem; border-radius: .5rem; font-weight:600; font-size:1.05rem; }
+  .download:hover, .download:focus { background:#17492f; }
+  .note { font-size:.95rem; color:#555; margin-top:.6rem; }
+  h2 { font-size: 1.35rem; margin: 2.5rem 0 .75rem; }
   ul { padding-left: 1.2rem; }
-  .sub { color: #5d5a54; margin: 0 0 2rem; }
-  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #dcd8cf; color: #5d5a54; font-size: .95rem; }
-  a { color: #8a5a1a; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #14140f; color: #ece8df; }
-    .sub, footer { color: #a9a49a; }
-    footer { border-color: #2e2c25; }
-    a { color: #d9a45b; }
-  }
+  li { margin: .4rem 0; }
+  footer { border-top:1px solid #ddd; margin-top:3rem; padding-top:1.25rem; font-size:.95rem; color:#555; }
+  a { color:#1f5f3f; }
+  .arabic { direction: rtl; text-align: right; font-family: "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif; }
+  .arabic ul { padding-left:0; padding-right:1.2rem; }
+  hr.sep { border:0; border-top:1px solid #ddd; margin:3rem 0; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Untold Egypt Pipeline - Privacy Policy</h1>
-  <p class="sub">Last updated 11 December 2026</p>
+  <section id="english">
+    <h1>OS Reader</h1>
+    <p class="tagline">An Android app that reads your documents aloud in Arabic, built for people who listen rather than look.</p>
+    <p><a class="download" href="https://github.com/omersuleiman/omersuleiman.github.io/releases/latest/download/OSReader-v3.1.apk">Download the app (APK)</a></p>
+    <p class="note">Android 8.0 or newer. Installing from outside Google Play means Android will ask you to allow installs from this source.</p>
 
-  <p>Untold Egypt Pipeline is a personal publishing tool. It runs for one YouTube
-  channel, <a href="https://www.youtube.com/@untold_egypt_history">Untold Egypt</a>,
-  and it runs only with the permission of that channel's owner, Omer Suleiman. It is
-  not a service offered to the public and it has no other users.</p>
+    <h2>What it does</h2>
+    <ul>
+      <li>Opens PDF, Word (docx), EPUB, plain text and photos of pages.</li>
+      <li>Reads aloud with the Arabic voice on your phone, and moves paragraph by paragraph so you keep your place.</li>
+      <li>PDF files that already contain text open immediately, with no waiting and no processing.</li>
+      <li>Scanned pages and photos are turned into text through your own Google Drive account, then the temporary copies are deleted.</li>
+      <li>Every control has a spoken label and a large touch target, and nothing depends on gestures or icons.</li>
+      <li>Your documents stay on your phone. There is no account to create and nothing to sign up for.</li>
+    </ul>
 
-  <h2>What the tool does</h2>
-  <p>It writes short video scripts, narrates them, and uploads the finished videos to
-  the Untold Egypt channel through Google's YouTube Data API. It also reads that
-  channel's own public details, such as its name and its list of videos, to confirm an
-  upload succeeded.</p>
+    <h2>Privacy</h2>
+    <p>Read the <a href="privacy.html">privacy policy</a>. In short: no servers, no analytics, no ads, no tracking, and the only outside service involved is Google, used with your own Drive account for text recognition.</p>
 
-  <h2>What it reads and stores</h2>
-  <ul>
-    <li>Data from the Untold Egypt channel only: its public name, its video list, and
-    the videos the tool uploads to it.</li>
-    <li>An access permission ("OAuth refresh token") from the channel owner's Google
-    Account, which lets the tool upload videos and read that channel. This is kept in
-    the owner's private password vault and in the owner's own private computer
-    files.</li>
-    <li>Text the owner sends the tool, so it knows which topic to make a video about.</li>
-  </ul>
+    <footer>
+      <p>Made by Omar Soliman. Contact: <a href="mailto:omer1442009i@gmail.com">omer1442009i@gmail.com</a></p>
+    </footer>
+  </section>
 
-  <h2>What it does not do</h2>
-  <ul>
-    <li>It does not read, collect or store data about viewers or any other person.</li>
-    <li>It does not read other channels or other people's Google Accounts.</li>
-    <li>It does not sell, rent or share data with anyone.</li>
-    <li>It does not run advertising or analytics, and it does not track visitors to
-    this page.</li>
-  </ul>
+  <hr class="sep">
 
-  <h2>Where the data lives</h2>
-  <p>The permission token is held in the channel owner's password vault and in private
-  files on the owner's own machine. Uploaded videos are stored by YouTube under that
-  channel, and the channel's own settings decide who can see them.</p>
+  <section id="arabic" class="arabic" lang="ar" dir="rtl">
+    <h1>OS Reader</h1>
+    <p class="tagline">تطبيق أندرويد يقرأ مستنداتك بصوت عربي، لمن يستمع أكثر مما ينظر.</p>
+    <p><a class="download" href="https://github.com/omersuleiman/omersuleiman.github.io/releases/latest/download/OSReader-v3.1.apk">حمّل التطبيق (ملف APK)</a></p>
+    <p class="note">يعمل على أندرويد 8.0 أو أحدث. التثبيت من خارج متجر جوجل بلاي يحتاج منك السماح بالتثبيت من هذا المصدر.</p>
 
-  <h2>Removing access</h2>
-  <p>The channel owner can remove this tool's access at any time at
-  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
-  Once that access is removed the tool can no longer read or upload anything, and
-  deleting the stored token removes the last copy of it.</p>
+    <h2>ما الذي يفعله التطبيق</h2>
+    <ul>
+      <li>يفتح ملفات PDF ووورد وEPUB والنصوص العادية وصور الصفحات.</li>
+      <li>يقرأ بصوت عربي من الهاتف، ويتنقل بك فقرة فقرة حتى لا تفقد موضعك.</li>
+      <li>ملفات PDF التي تحتوي نصًا جاهزًا تُفتح فورًا بلا انتظار وبلا معالجة.</li>
+      <li>الصفحات المصوّرة والصور تُحوَّل إلى نص عبر حسابك أنت في Google Drive، ثم تُحذف النسخ المؤقتة.</li>
+      <li>كل زر له اسم منطوق ومساحة لمس كبيرة، ولا شيء يعتمد على الإيماءات أو الأيقونات وحدها.</li>
+      <li>مستنداتك تبقى على هاتفك. لا حساب تُنشئه ولا تسجيل مطلوب.</li>
+    </ul>
 
-  <h2>Contact</h2>
-  <p>Questions about this policy, or a request to delete data:
-  <a href="mailto:omer1442009i@gmail.com">omer1442009i@gmail.com</a>.</p>
+    <h2>الخصوصية</h2>
+    <p>اقرأ <a href="privacy.html">سياسة الخصوصية</a>. باختصار: لا خوادم ولا تحليلات ولا إعلانات ولا تتبّع، والجهة الخارجية الوحيدة هي جوجل عبر حسابك في Drive للتعرف على النص.</p>
 
-  <footer>This page is the privacy policy for the OAuth application named
-  "Untold Egypt Pipeline".</footer>
+    <footer>
+      <p>من تطوير عمر سليمان. للتواصل: <a href="mailto:omer1442009i@gmail.com">omer1442009i@gmail.com</a></p>
+    </footer>
+  </section>
 </main>
 </body>
 </html>
